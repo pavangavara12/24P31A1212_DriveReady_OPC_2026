@@ -25,4 +25,4 @@ This notebook contains my Day 1 practical work from the Agentic AI learning jour
 Learned the fundamentals of AI and how to connect and interact with an AI model using Python.
 
 ## Author
-Satyaharshith
+Pavan
